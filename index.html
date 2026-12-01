@@ -518,7 +518,24 @@
       {
         id: "script", kind: "buy", title: "Script Paid",
         blurb: "Script berbayar. Beli lewat chat admin.",
-        items: []
+        items: [
+          {
+            title: "Zeezee Importer Ultimate", tag: "Tool all-in-one", status: "ready",
+            image: "zeezee-importer.jpg",
+            desc: "Tool all-in-one untuk Roblox Studio: import, build, dan banyak lagi. Build More, Create More!",
+            includes: [
+              "Import RBXM",
+              "Toolbox Creator Store (VIP terbuka)",
+              "Command Bar (PC)",
+              "Output",
+              "Brush dan Generate Terrain",
+              "Plugin Manager",
+              "Fly dan TP to Part",
+              "Dan masih banyak fitur lainnya"
+            ],
+            meta: ["Update berkala", "Ringan dan stabil", "Support ramah"]
+          }
+        ]
       },
       {
         id: "map", kind: "buy", title: "Stok Map",
@@ -614,7 +631,7 @@
       } else if (sold) {
         actions = '<span class="btn btn-off" aria-disabled="true">Sudah terjual</span>';
       } else {
-        var msg = "Halo admin, saya mau beli " + it.title + " (" + rupiah(it.price) + ").";
+        var msg = "Halo admin, saya mau beli " + it.title + (it.price ? " (" + rupiah(it.price) + ")" : "") + ". Boleh tahu harganya?";
         actions =
           '<a class="btn btn-primary" href="' + waLink(msg) + '" target="_blank" rel="noopener">Beli via WhatsApp</a>' +
           '<a class="btn btn-ghost" href="' + esc(STORE.discordUrl) + '" target="_blank" rel="noopener">Chat Discord</a>';
